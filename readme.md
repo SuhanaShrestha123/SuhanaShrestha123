@@ -71,7 +71,7 @@
 
 ## 📫 Connect with Me
 
-📧 Email: your-email@example.com
+📧 Email: suhanashrestha67@gmail.com
 
 🌍 Nepal
 
